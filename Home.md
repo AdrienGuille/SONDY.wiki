@@ -1,1 +1,11 @@
-Welcome to the SONDY wiki!
+## Welcome to the SONDY wiki!
+
+SONDY is an open source social media data mining software (event detection + influence analysis)
+
+## Contents
+
+Using SONDY for the first time? See this page: [First Use](https://github.com/AdrienGuille/SONDY/wiki/First-Use)  
+
+Learn more about: [Data-Manipulation-Service](https://github.com/AdrienGuille/SONDY/wiki/Data-Manipulation-Service), [Event-Detection-Service](https://github.com/AdrienGuille/SONDY/wiki/Event-Detection-Service), [Influence-Analysis-Service](https://github.com/AdrienGuille/SONDY/wiki/Influence-Analysis-Service)
+
+
