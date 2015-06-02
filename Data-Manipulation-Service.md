@@ -1,1 +1,0 @@
-![User interface of the data manipulation service](http://mediamining.univ-lyon2.fr/people/guille/sondy/sondy-data.jpg)
