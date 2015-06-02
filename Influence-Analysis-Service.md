@@ -1,1 +1,0 @@
-![User interface of the influence analysis service](http://mediamining.univ-lyon2.fr/people/guille/sondy/sondy-network.jpg)
