@@ -27,12 +27,12 @@ A dataset consist in a set of messages (e.g. tweets), and - optionally - a netwo
 ### Message file structure
 - A message per line
 - 3 fields per line, separated by a tab: author \t timestamp (format: YYYY-MM-DD HH:mm:ss) \t message_content 
-Example: adrienguille	2009-05-28 22:13:58	Hello Twitter! #myfirstTweet 
+- Example: adrienguille	2009-05-28 22:13:58	Hello Twitter! #myfirstTweet 
 
 ### Network file structure
 - A directed edge per line
 - 2 fields per line: initial_vertex \t terminal_vertex
-Example : adrienguille	NoelGallagher
+- Example : adrienguille	NoelGallagher
 
 Once the data have been successfully imported, the dataset will appear in the list of available datasets.
 
