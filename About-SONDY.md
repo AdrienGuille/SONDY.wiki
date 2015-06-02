@@ -5,3 +5,7 @@ SONDY (SOcial Network DYnamics) is an open source software written in Java for c
 The goal of this software is to provide a way to identify events to which people react, and to identify the most influential people inside these events. To this end, SONDY implements several state-of-the-art algorithms and various visualizations that allow for an efficient exploration of the data. SONDY also offers data preprocessing functionalities and features an advanced user interface.
 
 ![](http://mediamining.univ-lyon2.fr/people/guille/sondy-resources/interface.jpg)
+
+# Paper (citation)
+
+Adrien Guille, Cécile Favre, Hakim Hacid, Djamel Zighed (2013) SONDY: An Open Source Platform for Social Dynamics Mining and Analysis. In Proceedings of the 2013 ACM International Conference on Management of Data (SIGMOD), pp. 1005-1008.
