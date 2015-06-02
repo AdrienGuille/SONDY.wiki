@@ -1,1 +1,0 @@
-![User interface of the event detection service](http://mediamining.univ-lyon2.fr/people/guille/sondy/sondy-events.jpg)
